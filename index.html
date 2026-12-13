@@ -18,12 +18,12 @@
 <link rel="canonical" href="https://skypai0326.github.io/course-codex-basic/index.html">
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{--c-bg:#f5f3ee;--c-surface:#edeae3;--c-card:#ffffff;--c-border:#d8d4cb;--c-border-soft:#e8e4da;--c-text:#2c2b28;--c-muted:#8c8880;--c-faint:#bcb8ae;--c-main:#b5703a;--radius:4px;--radius-sm:3px}
+:root{--c-bg:#f7fafc;--c-surface:#eef3f9;--c-card:#fcfdfe;--c-border:#dee7ef;--c-border-soft:#e8eef4;--c-text:#344552;--c-muted:#586c80;--c-faint:#5d7083;--c-main:#245e8c;--radius:4px;--radius-sm:3px}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:'Noto Sans TC',sans-serif;background:var(--c-bg);color:var(--c-text);min-height:100vh}
 .skip-link{position:absolute;left:-9999px;top:0;z-index:100;background:var(--c-text);color:#fff;padding:10px 16px;border-radius:0 0 6px 0;font-size:.85rem;text-decoration:none}.skip-link:focus{left:0}
-.topbar{position:sticky;top:0;z-index:50;height:56px;background:rgba(245,243,238,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--c-border);display:flex;align-items:center;padding:0 48px;gap:16px}
+.topbar{position:sticky;top:0;z-index:50;height:56px;background:rgba(247,250,252,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--c-border);display:flex;align-items:center;padding:0 48px;gap:16px}
 .logo{font-family:'Shippori Mincho',serif;font-weight:700;font-size:1.05rem;color:var(--c-text);letter-spacing:.05em;text-decoration:none}
 .topbar-divider{width:1px;height:18px;background:var(--c-border)}
 .topbar-sub{font-size:.8rem;color:var(--c-muted)}
@@ -58,10 +58,10 @@ body{font-family:'Noto Sans TC',sans-serif;background:var(--c-bg);color:var(--c-
 .lesson-card:not(.locked):hover{transform:translateX(4px)}
 .lesson-card.locked{opacity:.5;cursor:not-allowed;pointer-events:none}
 .lesson-band{width:4px;align-self:stretch;flex-shrink:0}
-.band-1{background:#b5703a}
-.band-2{background:#c9963a}
-.band-3{background:#5a7a5a}
-.band-4{background:#6b7fa3}
+.band-1{background:#245e8c}
+.band-2{background:#245e8c}
+.band-3{background:#245e8c}
+.band-4{background:#245e8c}
 .lesson-body{padding:16px 20px;flex:1;display:flex;align-items:center;gap:16px}
 .lesson-num{font-size:.7rem;color:var(--c-muted);white-space:nowrap;letter-spacing:.5px}
 .lesson-title{font-family:'Shippori Mincho',serif;font-size:1rem;font-weight:700;flex:1;line-height:1.4}
@@ -96,15 +96,15 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 </head>
 <body>
 <style id="_gs">
-#_gate{position:fixed;inset:0;z-index:9999;background:#f5f3ee;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans TC',sans-serif}
-#_gate-box{width:100%;max-width:340px;padding:48px 36px;background:#fff;border:1px solid #d8d4cb;border-radius:6px;text-align:center}
-#_gate-title{font-family:'Noto Serif TC',serif;font-size:1.35rem;font-weight:700;color:#2c2b28;margin-bottom:8px}
-#_gate-sub{font-size:.8rem;color:#8c8880;margin-bottom:28px;line-height:1.7}
-#_gate-input{width:100%;padding:10px 14px;border:1px solid #d8d4cb;border-radius:6px;font-size:.95rem;font-family:inherit;background:#f5f3ee;color:#2c2b28;outline:none;text-align:center;letter-spacing:.15em;box-sizing:border-box}
-#_gate-input:focus{border-color:#6b7fa3;background:#fff}
-#_gate-btn{margin-top:12px;width:100%;padding:11px;background:#6b7fa3;color:#fff;border:none;border-radius:6px;font-size:.85rem;font-family:inherit;cursor:pointer;transition:background .2s}
-#_gate-btn:hover{background:#5c6f91}
-#_gate-err{font-size:.76rem;color:#b5703a;margin-top:10px;min-height:16px}
+#_gate{position:fixed;inset:0;z-index:9999;background:#f7fafc;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans TC',sans-serif}
+#_gate-box{width:100%;max-width:340px;padding:48px 36px;background:#fcfdfe;border:1px solid #dee7ef;border-radius:6px;text-align:center}
+#_gate-title{font-family:'Shippori Mincho',serif;font-size:1.35rem;font-weight:700;color:#344552;margin-bottom:8px}
+#_gate-sub{font-size:.8rem;color:#586c80;margin-bottom:28px;line-height:1.7}
+#_gate-input{width:100%;padding:10px 14px;border:1px solid #dee7ef;border-radius:6px;font-size:.95rem;font-family:inherit;background:#f7fafc;color:#344552;outline:none;text-align:center;letter-spacing:.15em;box-sizing:border-box}
+#_gate-input:focus{border-color:#245e8c;background:#fcfdfe}
+#_gate-btn{margin-top:12px;width:100%;padding:11px;background:#245e8c;color:#fff;border:none;border-radius:6px;font-size:.85rem;font-family:inherit;cursor:pointer;transition:background .2s}
+#_gate-btn:hover{background:#1b4a70}
+#_gate-err{font-size:.76rem;color:#9a463d;margin-top:10px;min-height:16px}
 </style>
 <div id="_gate">
   <div id="_gate-box">
@@ -160,7 +160,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 
   <!-- Part 1 -->
   <div class="part-head">
-    <div class="part-label" style="color:#b5703a">Part 1</div>
+    <div class="part-label" style="color:#245e8c">Part 1</div>
     <div class="part-title">上手與第一個專案</div>
     <div class="part-line"></div>
     <div class="part-count">3 CH · 38min</div>
@@ -197,7 +197,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 
   <!-- Part 2 -->
   <div class="part-head">
-    <div class="part-label" style="color:#c9963a">Part 2</div>
+    <div class="part-label" style="color:#245e8c">Part 2</div>
     <div class="part-title">檔案與表格實作</div>
     <div class="part-line"></div>
     <div class="part-count">2 CH + 1 PRAC · 52min</div>
@@ -240,7 +240,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 
   <!-- Part 3 -->
   <div class="part-head">
-    <div class="part-label" style="color:#5a7a5a">Part 3</div>
+    <div class="part-label" style="color:#245e8c">Part 3</div>
     <div class="part-title">Skill 與外掛擴充</div>
     <div class="part-line"></div>
     <div class="part-count">2 CH · 45min</div>
@@ -268,7 +268,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,[tabindex]:focus-visibl
 
   <!-- Part 4 -->
   <div class="part-head">
-    <div class="part-label" style="color:#6b7fa3">Part 4</div>
+    <div class="part-label" style="color:#245e8c">Part 4</div>
     <div class="part-title">能力地圖——自動化、部署與進階展示</div>
     <div class="part-line"></div>
     <div class="part-count">2 CH · 35min · 全示範</div>
